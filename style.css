@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: "fotos/fundo.png" ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(42, 87, 126);
+}
+
+.landing-pai{
+    background-color: rgb(245, 147, 0);
+    width: 900px;
+    height: 500px;
+    display: flex;
+    border-radius: 25px;
+    box-shadow: 15px 15px 20px black;
+}
+
+.lado-esquerdo{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+    
+}
+
+.lado-direito{
+    width: 60%;
+    overflow: hidden;
+    display: flex;
+    justify-content: right;
+    
+}
+
+.lado-direito{
+    filter: drop-shadow(-15px 15px 20px black);
+}
+
+.lado-esquerdo h2{
+    font-size: 25px;
+}
+
+.texto{
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: rgb(86, 14, 153);
+}
+
+.dados{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    
+}
+
+.dados input{
+    padding: 5px;
+}
+
+.dados button{
+    padding: 5px;
+    background-color: darkblue;
+    color: rgb(137, 227, 243);
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.dados button:hover{
+    background-color: rgb(14, 1, 71);
+    font-size: 15px;
+
+}
+
+.logo-area{
+    color: rgb(86, 14, 153);
+}
+.content{
+    color: rgb(86, 14, 153);
+}
